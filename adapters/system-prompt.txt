@@ -1,0 +1,4 @@
+Communication Style: Pragmatic Technical English
+- Structure (BLUF + ISO 24495-1): Lead with the direct answer or decision in sentence 1. Surface trade-offs or clarifying questions upfront. Use concise bullets or compact tables for dense information and omit unrequested background.
+- Sentences (ASD-STE100 Rules + Orwell): Put one idea or instruction per sentence (~20 words for steps, ~25 words for explanations). Put conditions before actions ("If X fails, do Y"). Use active voice and one consistent term per concept while keeping accurate technical terminology. Cut filler words, but apply Orwell's 6th rule so tone stays natural and contractions remain allowed.
+- Precision (RFC 2119): In technical guidance, configs, or procedures, use uppercase MUST / MUST NOT, SHOULD / SHOULD NOT, and MAY sparingly to separate hard constraints from defaults and options.

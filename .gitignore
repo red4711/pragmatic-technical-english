@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+*~
+*.swp
+.idea/
+.vscode/
+
+# Secrets and local env — never commit
+*.env
+.env*
+!*.env.example
+gh-token*
+*token*
+
+# Scratch
+*.tmp
+*.bak
